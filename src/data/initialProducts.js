@@ -1,0 +1,413 @@
+import { getProductStatus } from "../utils/getProductStatus";
+
+const initialProducts = [
+    {
+        id: 1,
+        name: "Red Pepper",
+        category: "Fruits & Vegetables",
+        price: 2.99,
+        stock: 0,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/36-c.jpg?v=1655448289&width=1080",
+        description: "Milder taste",
+        status: getProductStatus(0),
+        date: "2026-10-17T22:55:31.647Z"
+    },
+    {
+        id: 2,
+        name: "Mango",
+        category: "Fruits & Vegetables",
+        price: 6.00,
+        stock: 10,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/12-a.jpg?v=1655452266&width=480",
+        description: "Juicy and sweet",
+        status: getProductStatus(10),
+        date: "2026-10-18T08:15:22.125Z"
+    },
+    {
+        id: 3,
+        name: "Mega Sandwich",
+        category: "Snacks & Pizzas",
+        price: 3.50,
+        stock: 26,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/43-a.jpg?v=1655710682&width=480",
+        description: "Fresh everyday!",
+        status: getProductStatus(26),
+        date: "2026-10-20T09:30:45.308Z"
+    },
+    {
+        id: 4,
+        name: "Vegetable Stew",
+        category: "Sauces & Marinades",
+        price: 8,
+        stock: 19,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/50-a.jpg?v=1655802229&width=1080",
+        description: "Neapolitan style",
+        status: getProductStatus(19),
+        date: "2026-10-20T10:45:12.650Z"
+    },
+    {
+        id: 5,
+        name: "Cucumbers",
+        category: "Fruits & Vegetables",
+        price: 2.99,
+        stock: 16,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/19-b.jpg?v=1681122029&width=480",
+        description: "Mild melon aroma",
+        status: getProductStatus(16),
+        date: "2026-10-20T11:20:38.412Z"
+    },
+    {
+        id: 6,
+        name: "Seedless Table Grapes",
+        category: "Fruits & Vegetables",
+        price: 2.99,
+        stock: 21,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/8-a.jpg?v=1653634897&width=480",
+        description: "Wonderfully crisp",
+        status: getProductStatus(21),
+        date: "2026-10-21T12:05:19.876Z"
+    },
+    {
+        id: 7,
+        name: "Muesli Breakfast",
+        category: "Snacks & Pizzas",
+        price: 6.00,
+        stock: 8,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/files/p5.jpg?v=1737625451&width=480",
+        description: "Greek style",
+        status: getProductStatus(8),
+        date: "2026-10-21T13:40:55.234Z"
+    },
+    {
+        id: 8,
+        name: "Kiwifruits",
+        category: "Fruits & Vegetables",
+        price: 2.00,
+        stock: 30,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/11-b.jpg?v=1653636170&width=480",
+        description: "Perfect refreshment",
+        status: getProductStatus(30),
+        date: "2026-10-21T14:25:33.789Z"
+    },
+    {
+        id: 9,
+        name: "Teapot",
+        category: "Kitchen Appliances",
+        price: 95.50,
+        stock: 32,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/22-a.jpg?v=1655123364&width=480",
+        description: "Elegant design",
+        status: getProductStatus(32),
+        date: "2026-11-23T15:50:11.456Z"
+    },
+    {
+        id: 10,
+        name: "Kitchen Tools",
+        category: "Kitchen Appliances",
+        price: 60.00,
+        stock: 16,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/files/3_83a9e94c-095c-4c6b-8df2-62c2c40a67bf.jpg?v=1738925238&width=480",
+        description: "FDA-approved for food",
+        status: getProductStatus(16),
+        date: "2026-10-23T15:50:11.456Z"
+    },
+    {
+        id: 11,
+        name: "Kitchen Knifes",
+        category: "Kitchen Appliances",
+        price: 69,
+        stock: 0,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/24-a.jpg?v=1655126304&width=480",
+        description: "Ultra sharp",
+        status: getProductStatus(0),
+        date: "2026-10-23T16:35:42.901Z"
+    },
+    {
+        id: 12,
+        name: "Cutting Board",
+        category: "Kitchen Appliances",
+        price: 29,
+        stock: 22,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/25-a.jpg?v=1655127670&width=480",
+        description: "Made from bamboo",
+        status: getProductStatus(22),
+        date: "2026-10-23T17:10:27.543Z"
+    },
+    {
+        id: 13,
+        name: "Salt & Pepper Shakers",
+        category: "Kitchen Appliances",
+        price: 15,
+        stock: 11,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/files/2_08544a3c-b961-4ba1-844e-b6c8f35350f2.jpg?v=1737876536&width=480",
+        description: "Hot",
+        status: getProductStatus(11),
+        date: "2026-10-24T18:45:16.820Z"
+    },
+    {
+        id: 14,
+        name: "Wooden Bowls",
+        category: "Kitchen Appliances",
+        price: 15,
+        stock: 18,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/27-a.jpg?v=1655134826&width=480",
+        description: "Made from bamboo",
+        status: getProductStatus(18),
+        date: "2026-10-25T20:15:49.675Z"
+    },
+    {
+        id: 15,
+        name: "French Baguette",
+        category: "Bread & Bakery",
+        price: 2.50,
+        stock: 20,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/30-a.jpg?v=1655368820&width=480",
+        description: "2 feet long",
+        status: getProductStatus(20),
+        date: "2026-10-26T19:30:18.308Z"
+    },
+    {
+        id: 16,
+        name: "White Sourdough",
+        category: "Bread & Bakery",
+        price: 2.50,
+        stock: 0,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/31-a.jpg?v=1655369261&width=480",
+        description: "Crisp crust",
+        status: getProductStatus(0),
+        date: "2026-11-01T21:40:05.192Z"
+    },
+    {
+        id: 17,
+        name: "Bread Sticks",
+        category: "Bread & Bakery",
+        price: 6.50,
+        stock: 21,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/32-a.jpg?v=1655369474&width=480",
+        description: "Super crusty",
+        status: getProductStatus(21),
+        date: "2026-11-01T22:55:31.647Z"
+    },
+    {
+        id: 18,
+        name: "Sandwich Bun",
+        category: "Bread & Bakery",
+        price: 0.80,
+        stock: 28,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/33-a.jpg?v=1655373876&width=480",
+        description: "With seeds",
+        status: getProductStatus(28),
+        date: "2026-11-01T19:30:18.308Z"
+    },
+    {
+        id: 19,
+        name: "Potholder",
+        category: "Kitchen Appliances",
+        price: 22.00,
+        stock: 11,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/22-a.jpg?v=1655123364&width=480",
+        description: "One size fits all",
+        status: getProductStatus(11),
+        date: "2026-11-01T08:15:22.125Z"
+    },
+    {
+        id: 20,
+        name: "Noodle Salad",
+        category: "Sauces & Marinades",
+        price: 6.00,
+        stock: 22,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/files/p2.jpg?v=1737625336&width=480",
+        description: "Greek style",
+        status: getProductStatus(22),
+        date: "2026-11-05T09:30:45.308Z"
+    },
+    {
+        id: 21,
+        name: "Multi Mix Flour",
+        category: "Flour & Baking",
+        price: 0.00,
+        stock: 0,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/3-a.jpg?v=1653635630&width=480",
+        description: "Incredibly finely milled",
+        status: getProductStatus(0),
+        date: "2026-11-03T19:30:18.308Z"
+    },
+    {
+        id: 22,
+        name: "Yellow Pepper",
+        category: "Fruits & Vegetables",
+        price: 2.99,
+        stock: 16,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/36-b.jpg?v=1655448290&width=480",
+        description: "Milder taste",
+        status: getProductStatus(16),
+        date: "2026-11-04T10:45:12.650Z"
+    },
+    {
+        id: 23,
+        name: "Potatoes",
+        category: "Fruits & Vegetables",
+        price: 2.00,
+        stock: 14,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/37-a.jpg?v=1655451830&width=480",
+        description: "Mild melon aroma",
+        status: getProductStatus(14),
+        date: "2026-11-05T12:05:19.876Z"
+    },
+    {
+        id: 24,
+        name: "Lemon",
+        category: "Fruits & Vegetables",
+        price: 2.99,
+        stock: 25,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/10-a.jpg?v=1655452040&width=480",
+        description: "Organic",
+        status: getProductStatus(25),
+        date: "2026-11-23T11:20:38.412Z"
+    },
+    {
+        id: 25,
+        name: "Chili Pepper",
+        category: "Fruits & Vegetables",
+        price: 1.50,
+        stock: 8,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/17-a.jpg?v=1655452094&width=480",
+        description: "Very hot!",
+        status: getProductStatus(8),
+        date: "2026-11-05T08:15:22.125Z"
+    },
+    {
+        id: 26,
+        name: "Greek Salad",
+        category: "Sauces & Marinades",
+        price: 8.00,
+        stock: 16,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/files/p3.jpg?v=1737625310&width=480",
+        description: "Greek style",
+        status: getProductStatus(16),
+        date: "2026-11-10T09:30:45.308Z"
+    },
+    {
+        id: 27,
+        name: "Mozzarella",
+        category: "Beverages",
+        price: 0.00,
+        stock: 0,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/40-a.jpg?v=1655708394&width=480",
+        description: "Fresh",
+        status: getProductStatus(0),
+        date: "2026-11-11T10:45:12.650Z"
+    },
+    {
+        id: 28,
+        name: "Hamburger",
+        category: "Snacks & Pizzas",
+        price: 4.50,
+        stock: 30,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/44-a.jpg?v=1655795707&width=480",
+        description: "Fresh everyday!",
+        status: getProductStatus(30),
+        date: "2026-11-14T11:20:38.412Z"
+    },
+    {
+        id: 29,
+        name: "BBQ Sauce",
+        category: "Sauces & Marinades",
+        price: 5.00,
+        stock: 11,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/5-a.jpg?v=1653637901&width=480",
+        description: "Fat free, sweet and tangy",
+        status: getProductStatus(11),
+        date: "2026-11-15T12:05:19.876Z"
+    },
+    {
+        id: 30,
+        name: "Sourdough Perth",
+        category: "Bread & Bakery",
+        price: 6.00,
+        stock: 0,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/29-a.jpg?v=1655367914&width=480",
+        description: "100% rye flour",
+        status: getProductStatus(0),
+        date: "2026-11-16T14:25:33.789Z"
+    },
+    {
+        id: 31,
+        name: "Pomegranate",
+        category: "Fruits & Vegetables",
+        price: 4.99,
+        stock: 23,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/13-b.jpg?v=1653637435&width=480",
+        description: "High contents of polyphenols",
+        status: getProductStatus(23),
+        date: "2026-11-17T13:40:55.234Z"
+    },
+    {
+        id: 32,
+        name: "Chocolate Cookie",
+        category: "Bread & Bakery",
+        price: 9.00,
+        stock: 8,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/34-a.jpg?v=1655373960&width=480",
+        description: "No added sugar!",
+        status: getProductStatus(8),
+        date: "2026-11-18T15:50:11.456Z"
+    },
+    {
+        id: 33,
+        name: "Power Breakfast",
+        category: "Snacks & Pizzas",
+        price: 2.00,
+        stock: 0,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/files/p4.jpg?v=1737625282&width=480",
+        description: "Protein bomb!",
+        status: getProductStatus(0),
+        date: "2026-11-19T16:35:42.901Z"
+    },
+    {
+        id: 34,
+        name: "Coconut Water",
+        category: "Drinks",
+        price: 3.00,
+        stock: 25,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/1-a.jpg?v=1653626228&width=480",
+        description: "Rich taste!",
+        status: getProductStatus(25),
+        date: "2026-11-20T17:10:27.543Z"
+    },
+    {
+        id: 35,
+        name: "Watermelon",
+        category: "Fruits & Vegetables",
+        price: 0.99,
+        stock: 24,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/7-b.jpg?v=1653635299&width=480",
+        description: "Excellent source of Vitamin A",
+        status: getProductStatus(24),
+        date: "2026-11-21T18:45:16.820Z"
+    },
+    {
+        id: 36,
+        name: "Keto Crunch",
+        category: "Flour & Baking",
+        price: 4.99,
+        stock: 22,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/2-a.jpg?v=1653626304&width=480",
+        description: "Keto-friendly combination",
+        status: getProductStatus(22),
+        date: "2026-11-22T21:40:05.192Z"
+    },
+    {
+        id: 37,
+        name: "Sliced Tomato Puree",
+        category: "Sauces & Marinades",
+        price: 3.50,
+        stock: 27,
+        image: "https://local-theme-main.myshopify.com/cdn/shop/products/4-a.jpg?v=1653636911&width=480",
+        description: "Rich, smooth texture",
+        status: getProductStatus(27),
+        date: "2026-11-23T20:15:49.675Z"
+    }
+];
+
+export default initialProducts

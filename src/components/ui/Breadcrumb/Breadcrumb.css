@@ -1,0 +1,18 @@
+.s-breadcrumb-container {
+  display: flex;
+  align-items: center;
+}
+
+.s-breadcrumb-item {
+  display: flex;
+  align-items: center;
+}
+
+.s-breadcrumb-item button {
+  font-size: var(--font-sm);
+  color: var(--secondary);
+}
+
+.s-breadcrumb-item button span {
+  margin: 0 var(--space-2);
+}
